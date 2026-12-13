@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+/AWS_certificate.pdf
+/Evangeline_Olivia_S_Resume.pdf
+/Infosys_Certificate.pdf
+/my_photo.jpeg
+/NPTEL- Cyber security and privacy.pdf
+/NPTEL- Introduction to information retrival.pdf
+/power bi.pdf
